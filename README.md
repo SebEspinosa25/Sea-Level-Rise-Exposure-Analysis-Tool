@@ -1,2 +1,3 @@
 # Sea-Level-Rise-Exposure-Analysis-Tool
 This is my final project for the University of Washington GIS Spatial Analysis With Python &amp; R Certificate Program. This script is intended as a tool to help local jurisdictions examine their exposure to future sea level rise. Users are encouraged to download the tool and alter the code as they see fit. Background and instructions can be found on this story map (https://storymaps.arcgis.com/stories/88cecc2da07741879aaa9f580f79a125).
+In this repository I have included a template version of the tool as well as an example version that includes outputs (in this case the exposure analysis was done for City of Bellingham Commercial Buildings. Furthermore, there is also a copy of the shapefile the tool produces. 
